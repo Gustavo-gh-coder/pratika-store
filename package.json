@@ -14,5 +14,6 @@
     "tailwindcss": "latest",
     "@tailwindcss/vite": "latest"
   },
-  "devDependencies": {}
+  "devDependencies": {},
+  "type": "module"
 }
